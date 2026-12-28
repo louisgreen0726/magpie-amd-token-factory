@@ -16,7 +16,7 @@ magpie plugin add github:louisgreen0726/magpie-amd-token-factory
 magpie plugin login amd-cloud
 ```
 
-也可以在 Magpie 面板左侧 **插件 › Discover** 搜索 `Token Factory` 一键安装，然后在登录提示里填入你的 API Key。
+也可以在 Magpie 面板左侧 **插件 › 发现 › 非官方插件 · GitHub** 列表里找到 **magpie-amd-token-factory**（GitHub 标签索引几分钟内收录）点击安装，然后填入你的 API Key。
 
 > 还没有 AMD Token Factory 账号？去 [Token Factory 控制台](https://developer.amd.com.cn/radeon/tokenfactory) 免费注册，顶部「您的 API 密钥」卡片复制以 `rc-` 开头的密钥即可。日常调用免费，无需启动 GPU 实例。
 
