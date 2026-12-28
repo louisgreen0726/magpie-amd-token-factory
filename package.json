@@ -1,0 +1,50 @@
+{
+  "name": "magpie-amd-token-factory",
+  "version": "1.0.0",
+  "description": "AMD Radeon Cloud Token Factory (developer.amd.com.cn) provider for Magpie: accurate Beijing-midnight pts quota, detailed usage windows, per-model usage, live fleet load reporting, and live model catalog.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./server": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "lib/*.mjs",
+    "icon.svg",
+    "README.md"
+  ],
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "opencode",
+    "opencode-plugin",
+    "amd",
+    "radeon",
+    "token-factory"
+  ],
+  "license": "MIT",
+  "engines": {
+    "magpie": ">=0.1.5169"
+  },
+  "magpie": {
+    "name": "AMD Token Factory",
+    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij48cmVjdCB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHJ4PSI4IiBmaWxsPSIjZmZmZmZmIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAuODQsMTAuODQpIHNjYWxlKDAuNTUpIHRyYW5zbGF0ZSgtMTA2LjQsMCkiIGZpbGw9IiNFRDFDMjQiPjxwb2x5Z29uIHBvaW50cz0iMTMwLjY0IDkuMDggMTE1Ljc1IDkuMDggMTA2LjY4IDAgMTM5LjcyIDAgMTM5LjcyIDMzLjA1IDEzMC42NCAyMy45NyAxMzAuNjQgOS4wOCIvPjxwb2x5Z29uIHBvaW50cz0iMTE1Ljc0IDIzLjk4IDExNS43NCAxMC45IDEwNi40IDIwLjI0IDEwNi40IDMzLjMzIDExOS40OCAzMy4zMyAxMjguODIgMjMuOTggMTE1Ljc0IDIzLjk4Ii8+PC9nPjwvc3ZnPg==",
+    "summary": {
+      "zh": "AMD Radeon Cloud Token Factory 免费模型：北京时间每日额度、精细用量与模型实时负载。",
+      "en": "AMD Radeon Cloud Token Factory free models: Beijing-midnight quota, detailed usage, and live model load."
+    }
+  },
+  "author": "louisgreen0726",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/louisgreen0726/magpie-amd-token-factory.git"
+  },
+  "bugs": {
+    "url": "https://github.com/louisgreen0726/magpie-amd-token-factory/issues"
+  },
+  "homepage": "https://github.com/louisgreen0726/magpie-amd-token-factory#readme",
+  "scripts": {
+    "test": "bun test"
+  }
+}
