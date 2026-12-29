@@ -97,6 +97,9 @@ test("catalogToModels: keeps chat + embedding, filters decision-only routers, co
   assert.ok(models["Qwen3-Embedding-8B"])
   assert.deepEqual(embedIds, ["Qwen3-Embedding-8B"])
   assert.equal(models["Qwen3-Embedding-8B"].capabilities.output.text, false)
+  assert.equal(models["Qwen3-Embedding-8B"].capabilities.output.embedding, true)
+  assert.deepEqual(models["Qwen3-Embedding-8B"].modalities.output, ["embedding"])
+  assert.deepEqual(models["DeepSeek-V4.1-Flash"].modalities.output, ["text"])
 })
 
 test("quotaFromHeaders parses rate-limit headers as pts", () => {

@@ -1,6 +1,6 @@
 {
   "name": "magpie-amd-token-factory",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "AMD Radeon Cloud Token Factory (developer.amd.com.cn) provider for Magpie: accurate Beijing-midnight pts quota, detailed usage windows, per-model usage, live fleet load reporting, and live model catalog.",
   "type": "module",
   "main": "./index.mjs",
